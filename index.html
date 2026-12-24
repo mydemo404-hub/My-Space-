@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ahmed-Geek | Web Developer &amp; Python Programmer</title>
+  <meta name="description" content="Ahmed-Geek — مطور مواقع إلكترونية ومبرمج بايثون. معرض أعمال ومشاريع تقنية في تطوير الويب والأتمتة." />
+  <meta property="og:title" content="Ahmed-Geek | Portfolio" />
+  <meta property="og:description" content="Website Developer &amp; Python Programmer — Projects, Skills &amp; Contact." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand" aria-label="Ahmed-Geek Home">
+        <span class="brand-bracket">&lt;</span><span class="brand-name">Ahmed-Geek</span><span class="brand-bracket">/&gt;</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary Navigation">
+        <a href="#about" data-i18n="nav.about">نبذة عني</a>
+        <a href="#skills" data-i18n="nav.skills">المهارات</a>
+        <a href="#projects" data-i18n="nav.projects">المشاريع</a>
+        <a href="#contact" data-i18n="nav.contact">تواصل معي</a>
+      </nav>
+
+      <div class="nav-controls">
+        <button type="button" class="icon-btn lang-btn" id="lang-toggle" aria-label="Switch Language">
+          <span id="lang-label">EN</span>
+        </button>
+
+        <button type="button" class="icon-btn theme-btn" id="theme-toggle" aria-label="Toggle Theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn menu-btn" id="menu-toggle" aria-label="Toggle Menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <a href="#about" data-i18n="nav.about">نبذة عني</a>
+      <a href="#skills" data-i18n="nav.skills">المهارات</a>
+      <a href="#projects" data-i18n="nav.projects">المشاريع</a>
+      <a href="#contact" data-i18n="nav.contact">تواصل معي</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.badge">متاح للمشاريع البرمجية والتعاون التقني</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span data-i18n="hero.greeting">مرحباً، أنا</span>
+            <span class="gradient-text">Ahmed-Geek</span>
+          </h1>
+
+          <p class="hero-role" data-i18n="hero.role">مطور مواقع إلكترونية ومبرمج بايثون</p>
+          <p class="hero-desc" data-i18n="hero.description">
+            أبني تطبيقات ويب سريعة ومتجاوبة، وأطوّر حلول بايثون وأدوات أتمتة عملية تركّز على الأداء، النظافة البرمجية، وتجربة المستخدم.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span data-i18n="hero.ctaProjects">استعرض المشاريع</span>
+              <svg class="dir-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary" data-i18n="hero.ctaContact">تواصل معي</a>
+          </div>
+        </div>
+
+        <!-- Developer Code Window -->
+        <div class="code-card" aria-label="Developer Profile Code Snippet">
+          <div class="code-header">
+            <div class="window-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="code-filename" dir="ltr">ahmed_geek.py</span>
+            <button type="button" class="copy-code-btn" id="copy-code-btn" data-i18n="hero.copySnippet">نسخ</button>
+          </div>
+          <pre class="code-body" dir="ltr"><code id="hero-code-content"><span class="tok-kw">class</span> <span class="tok-cls">Developer</span>:
+    <span class="tok-kw">def</span> <span class="tok-fn">__init__</span>(<span class="tok-self">self</span>):
+        <span class="tok-self">self</span>.handle = <span class="tok-str">"Ahmed-Geek"</span>
+        <span class="tok-self">self</span>.roles = [
+            <span class="tok-str">"Web Developer"</span>,
+            <span class="tok-str">"Python Programmer"</span>,
+        ]
+        <span class="tok-self">self</span>.focus = <span class="tok-str">"Clean UI &amp; Automation"</span>
+
+    <span class="tok-kw">def</span> <span class="tok-fn">build</span>(<span class="tok-self">self</span>, idea: <span class="tok-cls">str</span>) -> <span class="tok-cls">str</span>:
+        <span class="tok-kw">return</span> <span class="tok-str">f"Shipped: {idea}"</span></code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="about.kicker">من أنا</span>
+          <h2 class="section-title" data-i18n="about.title">نبذة مختصرة</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="card about-card">
+            <p class="about-text" data-i18n="about.p1">
+              أنا مطور مواقع إلكترونية ومبرمج بايثون شغوف بتحويل الأفكار إلى منتجات رقمية عملية وموثوقة. أجمع بين تصميم الواجهات الأمامية النظيفة وبناء الأنظمة الخلفية والأدوات البرمجية بلغة Python.
+            </p>
+            <p class="about-text" data-i18n="about.p2">
+              أحرص في كل مشروع على بساطة الكود وقابليته للتطوير، سرعة التحميل، ودعم تجربة استخدام مريحة على مختلف الأجهزة.
+            </p>
+          </div>
+
+          <div class="pillars-grid">
+            <article class="card pillar-card">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg>
+              </div>
+              <h3 data-i18n="about.pillar1Title">تطوير الويب الحديث</h3>
+              <p data-i18n="about.pillar1Desc">تصميم صفحات وتطبيقات متجاوبة، سريعة، ومهيأة لمحركات البحث.</p>
+            </article>
+
+            <article class="card pillar-card">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 16 4-4-4-4M6 8l-4 4 4 4M14.5 4l-5 16"/></svg>
+              </div>
+              <h3 data-i18n="about.pillar2Title">برمجة بايثون والأتمتة</h3>
+              <p data-i18n="about.pillar2Desc">بناء واجهات APIs، سكربتات أتمتة، وأدوات معالجة بيانات فعالة.</p>
+            </article>
+
+            <article class="card pillar-card">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/></svg>
+              </div>
+              <h3 data-i18n="about.pillar3Title">كود نظيف ومفتوح</h3>
+              <p data-i18n="about.pillar3Desc">توثيق واضح، هيكلة منظمة، وإدارة احترافية للإصدارات عبر Git.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="skills.kicker">التقنيات</span>
+          <h2 class="section-title" data-i18n="skills.title">المهارات والأدوات</h2>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <!-- Populated dynamically from app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head projects-head">
+          <div>
+            <span class="section-kicker" data-i18n="projects.kicker">معرض الأعمال</span>
+            <h2 class="section-title" data-i18n="projects.title">أبرز المشاريع</h2>
+            <p class="section-subtitle" data-i18n="projects.subtitle">
+              مجموعة مختارة من مشاريع الويب وبايثون. يمكنك تعديلها أو إضافة مشاريعك بسهولة من ملف البيانات.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by category" id="project-filters">
+            <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">
+              <span data-i18n="projects.filterAll">الكل</span>
+              <span class="filter-count" data-count="all">0</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="web" role="tab" aria-selected="false">
+              <span data-i18n="projects.filterWeb">تطوير الويب</span>
+              <span class="filter-count" data-count="web">0</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="python" role="tab" aria-selected="false">
+              <span data-i18n="projects.filterPython">بايثون</span>
+              <span class="filter-count" data-count="python">0</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="fullstack" role="tab" aria-selected="false">
+              <span data-i18n="projects.filterFullstack">متكامل</span>
+              <span class="filter-count" data-count="fullstack">0</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Populated dynamically from app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="card contact-card">
+          <div class="contact-copy">
+            <span class="section-kicker" data-i18n="contact.kicker">لنبدأ العمل معاً</span>
+            <h2 class="section-title" data-i18n="contact.title">تواصل معي</h2>
+            <p class="contact-desc" data-i18n="contact.desc">
+              هل لديك فكرة موقع، أداة بايثون، أو فرصة تعاون؟ يسعدني تواصلك عبر البريد الإلكتروني أو حساباتي البرمجية.
+            </p>
+          </div>
+
+          <div class="contact-actions" id="contact-links">
+            <!-- Populated dynamically from app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Project Details Modal -->
+  <div class="modal-backdrop" id="project-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog card">
+      <div class="modal-header">
+        <div>
+          <span class="project-category-badge" id="modal-category"></span>
+          <h3 id="modal-title"></h3>
+        </div>
+        <button type="button" class="icon-btn" id="modal-close" aria-label="Close modal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <p class="modal-summary" id="modal-summary"></p>
+      <div class="modal-highlights" id="modal-highlights"></div>
+      <div class="project-tags" id="modal-tags"></div>
+      <div class="modal-footer" id="modal-links"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p id="footer-copy"></p>
+      <a href="#hero" class="back-top" data-i18n="footer.backTop">العودة للأعلى ↑</a>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
